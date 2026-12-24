@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "clickclick",
+  "version": "${version}",
+  "name": "CLICK-CLICK",
+  "description": "Lightweight client-side Fabric mod with no custom UI. Hold the configured activation key with left or right mouse button for bounded 30-50 CPS local testing.",
+  "authors": [
+    "CLICK-CLICK"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.clickclick.ClickClickClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": ">=0.139.0"
+  }
+}
